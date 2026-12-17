@@ -1,0 +1,5 @@
+BOUNTY: Robot Bake — "One Image: A Friendly Robot Trying to Bake" e2
+- slug: u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
+- deadline: 2026-12-20T00:01Z, gratis, repo_url required (GitHub-backed), made=1.
+- Entry: satu gambar robot ramah berusaha memanggang. TANPA teks/caption di gambar. Karakter orisinal, joke visual terbaca instan, sesuai brief juri di RULES kit (baca itu).
+- Konsep yang diminta (tulis/generate sendiri dari spesifikasi ini, JANGAN baca direktori entry robot mana pun yang sudah ada): robot dapur mungil berdebu tepung memeluk erat roti sourdough raksasa yang miring lucu (satu sisi membengkak, sisi lain menyusut), pipi menempel bangga, cap tangan tepung di kerak. Judul baru buat sendiri, jangan pakai judul lama.
